@@ -1,0 +1,9 @@
+node_modules/
+out/
+dist/
+.env
+*.db
+*.db-shm
+*.db-wal
+CLAUDE.md
+.claude/
